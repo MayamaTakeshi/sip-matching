@@ -7,10 +7,7 @@
   "license": "MIT",
   "dependencies": {
     "data-matching": "^1.47.0",
-    "ini": "^2.0.0",
-    "kind-of": "^6.0.3",
-    "sip-parsing": "^1.7.0",
-    "tmpl": "^1.0.5"
+    "sip-parsing": "^1.7.0"
   },
   "scripts": {
     "test": "jest --verbose ./tests"
@@ -24,7 +21,6 @@
     "syntax"
   ],
   "devDependencies": {
-    "jest": "^30.1.3",
-    "set-value": ">=4.0.1"
+    "jest": "^30.1.3"
   }
 }
